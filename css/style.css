@@ -136,6 +136,8 @@ dialog::backdrop{background:#173f30e0}.dong{background:#173f30;color:#fff}.hop-b
 
 @media screen and (min-width:1100px) and (min-aspect-ratio:1/1){.hoc-phan{max-width:min(31em,33vw)}}
 @media screen and (min-width:1100px) and (max-width:1400px){#dau .nganh{font-size:.9em}}
+
+.cd-anh .f-be{width:34%;left:-7%;bottom:-5%}.cd .song .cd-anh .trong{animation:none}
 @media print{#dau{--inl:-58mm}.ten{top:32mm;left:14mm;max-width:150mm}h1{font-size:60px}.tranh{width:104mm}.mon,.be,.o,.gt figure,.gt figure img,.khung,.trong,.giot-lon,.quat,.k-be{transform:none!important;translate:none!important;rotate:none!important;scale:none!important;opacity:1!important}.quat{translate:-50% -50%!important}.duc,.g-do,.chay,.bot,.vong{display:none!important}.gt figure{width:84mm}.bay{width:calc(var(--w)*2.400mm)}.song-nuoc{height:14mm}.hv{margin-top:6px;font-size:12.500px}#gioi-thieu{padding-top:34mm!important}#du-an{padding-top:42mm!important}#tong-ket{padding-top:22mm!important}.phu-de{margin-bottom:8mm}#tong-ket .bon{margin-top:11mm!important;gap:20px 34px!important}.ket-chu{top:34mm}.ong{margin-top:20mm}.ong-nuoc{top:16mm;left:-14mm;right:-14mm;height:8mm}.nhan{font-size:12.500px}}
 :root{--bong:#ffffffcc;--ray:#7fe0cf;--vienlo:#173f30;--qua:#1f7a4d;--quac:#fff;--lvw:38px}.ray{box-shadow:0 0 0 2.500px #173f30}
 
